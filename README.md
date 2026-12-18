@@ -38,6 +38,7 @@
 ❤️ &emsp; I’m currently learning <code style="color:#9DAAF2"> Next.js </code> <br/><br/>
 📧 &emsp; Reach me anytime:<a style="color:#9DAAF2" href="mailto=hello@alpaycelik.dev"> shweblee@gmail.com</a><br/><br/>
 💬 &emsp; Ask me about anything <a style="color:#9DAAF2" href="https://github.com/sh-web-lee/sh-wen-lee/issues">here</a>
+💬 &emsp; Explore my website <a style="color:#9DAAF2" href="https://www.lijianyang.cn">here</a>
 
 </p>
 
